@@ -42,7 +42,39 @@ h3{font-size:1em;margin:1em 0 .3em;color:#444}
 details{background:#fff;border-radius:10px;padding:8px 12px;margin-top:1.6em;font-size:.85em}
 summary{cursor:pointer;font-weight:bold}
 details ul{padding-left:1.2em}
-.past [data-sec=sell]:not([data-n="0"]),.past [data-sec=buy]:not([data-n="0"]){opacity:.4}
+.past .tb{opacity:.4}
+.hd{display:flex;align-items:center;gap:8px;margin:2px 2px 8px}
+.hd>*{white-space:nowrap}
+.hd h1{font-size:1.25em;margin:0}
+.ok{background:#2e7d32;color:#fff;border-radius:6px;padding:1px 8px;font-size:.8em;font-weight:bold}
+.ok.bad{background:#ef6c00}
+.hd .paper{margin-left:auto;font-size:.74em}
+.tb{background:#fff;border-radius:12px;overflow:hidden;margin-bottom:10px;box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.tb h2{display:flex;align-items:baseline;gap:8px;margin:0;padding:6px 12px;border:0;color:#fff;font-size:1.1em;background:#b3261e}
+.tb h2 small{color:#fff;margin-left:auto}
+.tb[data-sec=sell] h2{background:#37474f}
+.rw{display:grid;grid-template-columns:1fr auto auto;align-items:center;padding:5px 12px;min-height:50px;border-top:1px solid #ececec;column-gap:12px;line-height:1.25}
+.rw.hh{min-height:0;padding:3px 12px;border:0;background:#f3f3f0;color:#666;font-size:.72em}
+.two .rw{grid-template-columns:1fr auto}
+.rw .n{font-weight:bold}
+.rw .r{text-align:right;white-space:nowrap;min-width:3.4em}
+.rw .q{font-weight:bold;font-size:1.05em}
+.rw .g{color:#666;font-size:.88em}
+.rw.hh .r{min-width:4.7em}
+.rw.hh .q{font-weight:normal;font-size:1em}
+.rw u{display:block;text-decoration:none;font-weight:normal;font-size:.76em;color:#777}
+.rw u.w{color:#b84700;font-weight:bold}
+.rw u.up{color:#c62828}
+.rw u.dn{color:#2e7d32}
+.tb .no{margin:0;padding:9px 12px;color:#666}
+.tb .rm{margin:0;padding:6px 12px;font-size:.8em;color:#444;background:#fffbe6;border-top:1px solid #f0e6b8}
+.more{margin:14px 2px 4px;color:#666;font-size:.85em}
+details.m{padding:0;margin:6px 0;font-size:1em}
+details.m>summary{padding:9px 12px}
+details.m>div{padding:0 12px 10px}
+details.m h2{display:none}
+.mean dt{font-weight:bold;margin-top:.5em}
+.mean dd{margin:0;color:#444;font-size:.92em}
 .act{font-size:1.12em;font-weight:bold;margin:.15em 0}
 .fin{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 10px;margin-top:8px;padding-top:8px;border-top:1px solid #e6e6e6}
 .fin div{font-size:.8em;color:#666;line-height:1.35}
@@ -63,22 +95,22 @@ details ul{padding-left:1.2em}
 .mon .num{text-align:right}
 .warnline{color:#b84700;font-weight:bold}
 details.in{background:none;padding:0;margin-top:6px;font-size:.92em}
-details.list{background:none;padding:0;font-size:1em}
 footer{color:#888;font-size:.8em;margin:2em 0 1em;text-align:center}
 </style>
 </head>
 <body>
 <main>
 <div class="old">這是 2026-12-17（四） 那天的紀錄。<a href="index.html">看最新的紀錄</a></div>
-<h1>60 天波段｜每日紀錄</h1>
-<section data-sec="status" data-rc="0" class="box"><p class="big">12/17（四）的清單</p><p class="say">今天正常更新。</p><p>要賣 <b>0</b> 檔、要買 <b>0</b> 檔；到目前為止合計 <b class="">0 萬</b></p><p><span class="paper">這是紙上紀錄，還沒有真的下單</span></p><p class="note">最後更新：2026-12-17（四） 19:06（開盤後才跑的）；資料到 12/16（三）收盤</p><p class="note">11 月營收：官方已公布 1,990 家，控制台已拿到 1,990 家</p></section>
-<section data-sec="sell" data-n="0"><h2>12/17（四）要賣（0 檔）</h2><p class="none">沒有要賣的</p></section>
-<section data-sec="buy" data-n="0"><h2>12/17（四）要買（0 檔） <small>每檔 125 萬</small></h2><p class="none">沒有要買的</p><p class="note">買法：250 支策略裡，同一天至少 3 支選中同一檔才買；同一檔只抱一筆、最多同時抱 16 檔，放不下的那一天整天不買。整天鎖漲停買不到的，接下來 2 天會再列出來，還是買不到就放掉。</p></section>
-<section data-sec="pnl" data-n="1"><h2>賺賠</h2><div class="tiles"><div class="tile">合計<b class="">0 萬</b>本金 2,000 萬的 +0.0%</div><div class="tile">最大回落<b>0 萬</b>本金的 0.0%</div><div class="tile">賣掉的<b class="">0 萬</b>0 筆，賺 0 筆、賠 0 筆</div><div class="tile">手上還沒賣的<b class="">0 萬</b>0 檔，用了 0／16 格</div></div><p class="none">買進之後，這裡會有損益曲線和每個月的賺賠。</p><p class="note">從 2026-12-17（四）開始記，每檔固定 125 萬、賺賠都不調整。照成交量算買得到多少：一天最多買平常成交的一成（就是清單寫的金額；當天成交更少就照當天的）、最多買 5 天，買不到的不算；賺賠已經扣掉 0.6% 成本。放不下、整天不買的有 0 天。</p></section>
-<section data-sec="hold" data-n="0"><h2>手上抱著（0 檔） <small>最多 16 檔</small></h2><p class="none">現在手上沒有抱著的</p></section>
-<section data-sec="tips" data-n="7"><h2>下單前看一下</h2><ol class="tips"><li>買：不必搶開盤，當天慢慢分批買就好。買在開盤、當天均價或收盤，一年下來幾乎一樣。</li><li>但是不要整批拖到隔天。隔天平均會貴大約 1%。</li><li>一檔一天最多買它平常一天成交金額的一成。買不完，第 2、3 天接著買，最多買到第 5 天。</li><li>成交小的照買，買多少算多少，不要整檔跳過。</li><li>開盤跳高 5% 以上，不要追第一筆。那種日子晚一點通常比開盤便宜，但是當天還是要買。</li><li>賣：要賣的那天開盤就賣，不要拖到收盤（標「收盤賣」的是抱滿天數的，那天收盤賣）。量小的一樣一天最多賣一成、分幾天賣。</li><li>同一檔 15 天線手上可能也有。買之前看一下標籤，兩邊加起來不要太多。</li></ol></section>
-<section data-sec="prev" data-n="0"><h2>前幾天</h2><p class="none">還沒有更早的紀錄</p></section>
-<details><summary>給維護的人看的細節</summary><ul><li>這一天的結束碼：0</li><li>自檢 (b) 昨天記下的票對今天重算：昨天記下的日子 2026-12-17 不在今天的資料裡</li><li>自檢 (c) 十年逐筆對昨天存的：比了 38,600 筆，0 筆不同（分在 0 支）——相同</li><li>補算的日子：沒有</li><li>今天至少 1 支選中的：0 檔</li><li>最新月營收列：2026-12-10，有 1989 家</li><li>今天新進來的季報：2026-Q3 1 檔</li><li>花的時間：5.2 分鐘（抓資料 0.0、算訊號 5.1）；記憶體最高 19.54 GB</li></ul></details>
+<div class="hd"><h1>12/17（四）</h1><span class="ok" data-sec="status" data-rc="0">已更新</span><span class="paper">紙上紀錄，還沒下單</span></div>
+<section class="tb two" data-sec="sell" data-n="0"><h2>賣 沒有</h2></section>
+<section class="tb" data-sec="buy" data-n="0"><h2>買 沒有</h2></section>
+<p class="more">下面是補充，需要時再點開</p>
+<details class="m"><summary>賺賠與曲線圖　0 萬</summary><div><section data-sec="pnl" data-n="1"><h2>賺賠</h2><div class="tiles"><div class="tile">合計<b class="">0 萬</b>本金 2,000 萬的 +0.0%</div><div class="tile">最大回落<b>0 萬</b>本金的 0.0%</div><div class="tile">賣掉的<b class="">0 萬</b>0 筆，賺 0 筆、賠 0 筆</div><div class="tile">手上還沒賣的<b class="">0 萬</b>0 檔，用了 0／16 格</div></div><p class="none">買進之後，這裡會有損益曲線和每個月的賺賠。</p><p class="note">從 2026-12-17（四）開始記，每檔固定 125 萬、賺賠都不調整。照成交量算買得到多少：一天最多買平常成交的一成（就是清單寫的金額；當天成交更少就照當天的）、最多買 5 天，買不到的不算；賺賠已經扣掉 0.6% 成本。放不下、整天不買的有 0 天。</p></section></div></details>
+<details class="m"><summary>手上抱著　0 檔</summary><div><section data-sec="hold" data-n="0"><h2>手上抱著（0 檔） <small>最多 16 檔</small></h2><p class="none">現在手上沒有抱著的</p></section></div></details>
+<details class="m"><summary>下單提醒七條</summary><div><section data-sec="tips" data-n="7"><h2>下單前看一下</h2><ol class="tips"><li>買：不必搶開盤，當天慢慢分批買就好。買在開盤、當天均價或收盤，一年下來幾乎一樣。</li><li>但是不要整批拖到隔天。隔天平均會貴大約 1%。</li><li>一檔一天最多買它平常一天成交金額的一成。買不完，第 2、3 天接著買，最多買到第 5 天。</li><li>成交小的照買，買多少算多少，不要整檔跳過。</li><li>開盤跳高 5% 以上，不要追第一筆。那種日子晚一點通常比開盤便宜，但是當天還是要買。</li><li>賣：要賣的那天開盤就賣，不要拖到收盤（標「收盤賣」的是抱滿天數的，那天收盤賣）。量小的一樣一天最多賣一成、分幾天賣。</li><li>同一檔 15 天線手上可能也有。買之前看一下標籤，兩邊加起來不要太多。</li></ol></section></div></details>
+<details class="m"><summary>標籤的意思、買賣規則</summary><div><dl class="mean"><dt>高於先等</dt><dd>開盤比昨天收盤高 5% 以上的那個價。開在這個價以上，不要追第一筆，晚一點再買，但是當天還是要買。</dd><dt>有零股</dt><dd>湊成整張會差超過 5% 的，才會寫幾張幾股；其他的已經湊成整張。</dd><dt>量小，分幾天買</dt><dd>一檔一天最多買平常成交金額的一成，買不完的明天會再列出來，最多買到第 5 天。一檔買滿是 125 萬，買不滿就算了。</dd><dt>鎖漲停，追第幾天</dt><dd>選中那天整天鎖漲停買不到，接下來 2 天會再列出來；還是買不到就放掉。</dd><dt>開盤賣、收盤賣</dt><dd>營收或利益率變差的，一開盤就賣；抱滿天數的，那天收盤賣。</dd><dt>15 日線有多少</dt><dd>15 日線手上也有同一檔。兩邊加起來不要太多。</dd><dt>怎麼選的</dt><dd>250 支策略裡，同一天至少 3 支選中同一檔才買；同一檔只抱一筆、最多同時抱 16 檔，放不下的那一天整天不買新的。</dd></dl></div></details>
+<details class="m"><summary>前幾天的清單</summary><div><section data-sec="prev" data-n="0"><h2>前幾天</h2><p class="none">還沒有更早的紀錄</p></section></div></details>
+<details class="m"><summary>更新時間與檢查</summary><div><p>最後更新：2026-12-17（四） 19:06（開盤後才跑的）</p><p>資料到 12/16（三）收盤</p><p>11 月營收：官方已公布 1,990 家，控制台已拿到 1,990 家</p><div class="note">這一天的結束碼：0<br>自檢 (b) 昨天記下的票對今天重算：昨天記下的日子 2026-12-17 不在今天的資料裡<br>自檢 (c) 十年逐筆對昨天存的：比了 38,600 筆，0 筆不同（分在 0 支）——相同<br>補算的日子：沒有<br>今天至少 1 支選中的：0 檔<br>最新月營收列：2026-12-10，有 1989 家<br>今天新進來的季報：2026-Q3 1 檔<br>花的時間：5.2 分鐘（抓資料 0.0、算訊號 5.1）；記憶體最高 19.54 GB</div></div></details>
 <footer>每個交易日早上由程式自動更新。</footer>
 </main>
 
