@@ -25,12 +25,16 @@ a{color:#1565c0}
 .top{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 .stk{font-weight:bold;font-size:1.08em}
 .cnt{background:#e6e6e6;border-radius:6px;padding:0 7px;font-size:.85em}
+.cnt.hot{background:#ffe0b2}
 .ret{margin-left:auto;font-weight:bold;font-size:1.08em}
 .up{color:#c62828}
 .dn{color:#2e7d32}
 .sub{color:#444;font-size:.92em}
-.codes{color:#888;font-size:.72em;word-break:break-all}
+h3{font-size:1em;margin:1em 0 .3em;color:#444}
+.tips{background:#fff;border-radius:10px;padding:10px 12px 10px 2em;margin:0}
+.tips li{margin:.35em 0}
 .none{color:#666}
+.orange{background:#ef6c00;color:#fff;border-radius:6px;padding:2px 8px;font-size:.9em}
 .note{color:#666;font-size:.85em}
 .stats{background:#fff;border-radius:10px;padding:10px 12px}
 .stats p{margin:.25em 0}
@@ -45,14 +49,15 @@ footer{color:#888;font-size:.8em;margin:2em 0 1em;text-align:center}
 <main>
 <div class="old">這是 2026-12-17（四） 那天的紀錄。<a href="index.html">看最新的紀錄</a></div>
 <h1>60 天波段｜每日紀錄</h1>
-<section data-sec="status" data-rc="0" class="box"><p class="big">最後更新：2026-12-17（四） 05:38</p><p>資料到：2026-12-16（三）</p><p><span class="paper">這是紙上紀錄，還沒有真的下單</span></p><p class="say">今天正常更新。</p></section>
-<section data-sec="buy" data-total="0" data-groups="0"><h2>今天開盤要買（0 檔）</h2><p class="none">今天沒有要買的</p></section>
-<section data-sec="sell" data-total="0" data-groups="0"><h2>今天收盤要賣（0 檔）</h2><p class="none">今天沒有要賣的</p></section>
-<section data-sec="hold" data-total="1" data-groups="1"><h2>手上抱著（1 筆）</h2><div class="item" data-n="1"><div class="top"><span class="stk">4961 天鈺</span><span class="ret dn">-2.3%</span></div><div class="sub">12/09 進場・進場價 181.5・抱了 6／60 天・預定 2027/03/16 賣</div><div class="codes">s4v_h060_05</div></div></section><p class="note">報酬算到 12/16 收盤，已經扣掉 0.6% 成本；紅色是賺、綠色是賠。預定賣出日是估計的，停牌會往後延。</p>
-<section data-sec="recent" data-total="0" data-groups="0"><h2>最近賣掉的（0 筆；最多列 30 筆）</h2><p class="none">還沒有賣掉的</p></section>
-<section data-sec="stats" data-closed="0"><h2>到目前為止</h2><div class="stats"><p>已經賣掉：<b>0 筆</b></p><p>平均每筆報酬：—（還沒有賣掉的）</p><p>手上抱著：<b>1 筆</b>，平均浮動報酬 <b class="dn">-2.3%</b></p><p class="note">報酬都已經扣掉 0.6% 的交易成本。</p></div></section>
-<section data-sec="prev"><h2>前幾天</h2><p class="days"><a href="2026-12-16.html">2026-12-16（三）</a><a href="2026-12-15.html">2026-12-15（二）</a><a href="2026-12-14.html">2026-12-14（一）</a><a href="2026-12-11.html">2026-12-11（五）</a><a href="2026-12-10.html">2026-12-10（四）</a><a href="2026-12-09.html">2026-12-09（三）</a><a href="2026-12-08.html">2026-12-08（二）</a></p></section>
-<details><summary>給維護的人看的細節</summary><ul><li>這一天的結束碼：0</li><li>自檢 (b) 昨天記下的訊號對今天重算：2026-12-15 那一列 0 處不同</li><li>自檢 (c) 十年逐筆對昨天存的：0 筆不同——相同</li><li>補算的日子：沒有</li><li>最新月營收列：2026-12-10，有 1989 家</li><li>今天新進來的季報：2026-Q3 1 檔</li><li>各段花的時間（秒）：fetch 134.0、signal_ctx 9.4、signal_build 341.0、signal_engine 0.6、signal_total 351.5、ledger 0.0、checks 1.7、records 0.0、total 487.9</li></ul></details>
+<section data-sec="status" data-rc="0" class="box"><p class="big">最後更新：2026-12-17（四） 15:44（開盤後才跑的）</p><p>資料到：2026-12-16（三）</p><p class="note">11 月營收：官方已公布 1,990 家，控制台已拿到 1,990 家</p><p><span class="paper">這是紙上紀錄，還沒有真的下單</span></p><p class="say">今天正常更新。</p></section>
+<section data-sec="sell" data-n="0"><h2>今天要賣（0 檔）</h2><p class="none">今天沒有要賣的</p></section>
+<section data-sec="buy" data-n="0"><h2>今天要買（0 檔）</h2><p class="none">今天沒有要買的</p><p class="note">買法：250 支策略裡，同一天至少 3 支選中同一檔才買；同一檔只抱一筆、最多同時抱 16 檔，放不下的那一天整天不買。</p></section>
+<section data-sec="hold" data-n="0"><h2>手上抱著（0／16 檔）</h2><p class="none">現在手上沒有抱著的</p></section>
+<section data-sec="tips" data-n="7"><h2>下單前看一下</h2><ol class="tips"><li>買：不必搶開盤，當天慢慢分批買就好。買在開盤、當天均價或收盤，一年下來幾乎一樣。</li><li>但是不要整批拖到隔天。隔天平均會貴大約 1%。</li><li>一檔一天最多買它平常一天成交金額的一成。買不完，第 2、3 天接著買，最多買到第 5 天。</li><li>成交小的照買，買多少算多少，不要整檔跳過。</li><li>開盤跳高 5% 以上，不要追第一筆。那種日子晚一點通常比開盤便宜，但是當天還是要買。</li><li>賣：要賣的那天開盤就賣，不要拖到收盤（標「收盤賣」的是抱滿天數的，那天收盤賣）。量小的一樣一天最多賣一成、分幾天賣。</li><li>同一檔 15 天線手上可能也有。買之前看一下標籤，兩邊加起來不要太多。</li></ol></section>
+<section data-sec="stats" data-n="0"><h2>到目前為止</h2><div class="stats"><p>已經賣掉：<b>0 筆</b></p><p>平均每筆：—（還沒有賣掉的）</p><p>現在用了：<b>0／16 格</b></p><p>放不下、整天不買的：<b>0 天</b></p><p class="note">從 2026-12-17（四）開始記。本金切成 16 格，每一檔買一格；合計＝每一筆的報酬加起來 ÷ 16。都已經扣掉 0.6% 成本，手上還沒賣的不算在內。</p></div></section>
+<section data-sec="recent" data-n="0"><h2>最近賣掉的（0 筆；最多列 30 筆）</h2><p class="none">還沒有賣掉的</p></section>
+<section data-sec="prev" data-n="0"><h2>前幾天</h2><p class="none">還沒有更早的紀錄</p></section>
+<details><summary>給維護的人看的細節</summary><ul><li>這一天的結束碼：0</li><li>自檢 (b) 昨天記下的票對今天重算：沒有昨天記下的票（第一次跑）</li><li>自檢 (c) 十年逐筆對昨天存的：沒有昨天存的十年逐筆（第一次跑）</li><li>補算的日子：沒有</li><li>今天至少 1 支選中的：0 檔</li><li>最新月營收列：2026-12-10，有 1989 家</li><li>今天新進來的季報：2026-Q3 1 檔</li><li>花的時間：7.8 分鐘（抓資料 2.7、算訊號 5.0）；記憶體最高 19.19 GB</li></ul></details>
 <footer>每個交易日早上由程式自動更新。</footer>
 </main>
 
